@@ -1,6 +1,6 @@
 {
   "timezone": "Europe/Warsaw",
-  "note": "2026 Sky Store Premiere 1–30 lineup from 30 October screenshot. Detailed plot summaries, cast, directors and genre; genre classifications are descriptive and may be approximate for unreleased films. One all-day listing per channel.",
+  "note": "Sky Store Premiere 1–30 lineup from 5 December 2026 screenshot. One all-day listing per channel. Runtime and anchor fields are legacy estimates; exact broadcast times are not confirmed.",
   "channels": {
     "1": {
       "runtime_seconds": 6360,
@@ -18,40 +18,40 @@
     "2": {
       "runtime_seconds": 5520,
       "anchor": "2026-10-11T12:37:42+02:00",
-      "confidence": "published_runtime_estimate",
+      "confidence": "unverified_placeholder",
       "movie": {
-        "title": "Primetime",
+        "title": "Clayface",
         "year": 2026,
-        "description": "In 2006, television host Chris Hansen sets out to make history with an ambitious undercover operation for To Catch a Predator. As the stakes rise and the operation goes disastrously wrong, his pursuit of ratings and fame becomes a troubling examination of sensationalism, ambition and the limits of televised justice.",
-        "director": "Lance Oppenheim",
-        "cast": "Robert Pattinson (Chris Hansen), Skyler Gisondo (Dan Plumb), Merritt Wever (Andie Bender), Phoebe Bridgers (Del), Matthew Maher (Xavier Von Erck)",
-        "genre": "Crime, Drama, Thriller"
+        "description": "A disfigured actor undergoes a radical treatment that transforms his body and threatens his identity, setting him on a path of revenge.",
+        "director": "James Watkins",
+        "cast": "Tom Rhys Harries, Naomi Ackie, Max Minghella, David Dencik, Eddie Marsan",
+        "genre": "Body Horror, Thriller"
       }
     },
     "3": {
       "runtime_seconds": 5880,
       "anchor": "2026-10-11T11:56:00+02:00",
-      "confidence": "pilot",
+      "confidence": "unverified_placeholder",
       "movie": {
-        "title": "Sense and Sensibility",
+        "title": "Other Mommy",
         "year": 2026,
-        "description": "After their family fortunes change, sisters Elinor and Marianne Dashwood must navigate financial insecurity, social expectations and the uncertain prospect of marriage. Elinor tries to conceal her feelings behind composure and good judgment, while Marianne follows her heart with passionate openness. As each faces disappointment and unexpected possibilities, the sisters discover the value of balancing reason with emotion in this new adaptation of Jane Austen's beloved novel.",
-        "director": "Georgia Oakley",
-        "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane, George MacKay, Fiona Shaw",
-        "genre": "Period Drama, Romance"
+        "description": "A young girl named Bela befriends a disturbing supernatural presence that resembles her mother. Her family must confront the threat as it grows more dangerous.",
+        "director": "Rob Savage",
+        "cast": "Jessica Chastain, Arabella Olivia Clark",
+        "genre": "Psychological Horror, Supernatural Thriller"
       }
     },
     "4": {
-      "runtime_seconds": 8460,
+      "runtime_seconds": 5400,
       "anchor": "2026-10-11T11:38:05+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Verity",
+        "title": "The Dog Stars",
         "year": 2026,
-        "description": "Struggling writer Lowen Ashleigh accepts a lucrative assignment to finish the books of bestselling author Verity Crawford, who can no longer complete her work. Staying at the isolated Crawford family estate, Lowen grows close to Verity's husband Jeremy but discovers a disturbing manuscript that appears to reveal terrible family secrets. As attraction, suspicion and fear intensify, Lowen struggles to distinguish truth from fiction and to understand whether the danger surrounding her is real or carefully orchestrated.",
-        "director": "Michael Showalter",
-        "cast": "Anne Hathaway, Dakota Johnson, Josh Hartnett, Ismael Cruz Córdova, Brady Wagner",
-        "genre": "Psychological Thriller, Mystery, Drama"
+        "description": "In a world devastated by a catastrophic pandemic, Hig, a pilot living at a remote airfield, has built a guarded existence alongside Bangley, a tough military survivalist. Their fragile safety is disrupted when a mysterious radio transmission offers the possibility of other survivors. Driven by grief, curiosity and the hope of human connection, Hig risks everything to fly beyond the boundaries of his isolated refuge, confronting dangers that test his instinct for survival and his faith in humanity.",
+        "director": "Ridley Scott",
+        "cast": "Jacob Elordi, Josh Brolin, Margaret Qualley, Guy Pearce, Benedict Wong, Allison Janney",
+        "genre": "Science Fiction, Post-Apocalyptic Thriller, Drama"
       }
     },
     "5": {
@@ -81,55 +81,55 @@
       }
     },
     "7": {
-      "runtime_seconds": 5880,
+      "runtime_seconds": 6600,
       "anchor": "2026-10-11T12:36:30+02:00",
-      "confidence": "pilot",
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Model Citizen",
+        "title": "Madden",
         "year": 2026,
-        "description": "Former police officer Steven Bay, struggling with amnesia and a fragmented past, seeks treatment while working on a secluded farm. Suspicious behavior, hostile encounters and unsettling surveillance convince him that his surroundings conceal something sinister. As his instincts return, he sets out to uncover the truth about his identity and the forces manipulating his life.",
-        "director": "Tag Mendillo",
-        "cast": "Aaron Eckhart (Steven Bay), Emmanuelle Chriqui (Gretchen Lowe), Paul Braunstein (Bud O'Neil), David Hewlett (Dr. Harris)",
-        "genre": "Science Fiction, Thriller, Mystery"
+        "description": "The story of John Madden's career from championship football coach to celebrated broadcaster and the creation of the Madden NFL video game franchise.",
+        "director": "David O. Russell",
+        "cast": "Nicolas Cage, Christian Bale, Kathryn Hahn, Sienna Miller, John Mulaney",
+        "genre": "Biography, Sports, Drama"
       }
     },
     "8": {
       "runtime_seconds": 6060,
       "anchor": "2026-10-11T12:11:55+02:00",
-      "confidence": "published_runtime_estimate",
+      "confidence": "unverified_placeholder",
       "movie": {
-        "title": "Your Mother Your Mother Your Mother",
+        "title": "The Social Reckoning",
         "year": 2026,
-        "description": "After his wife dies, Latif, a devoutly religious contract killer and father, struggles to protect his children while navigating grief, faith and the consequences of his violent profession. As dangerous figures close in across Houston, he faces impossible choices about fatherhood, survival and the life he has built.",
-        "director": "Bassam Tariq",
-        "cast": "Mahershala Ali (Latif), John Cho (Pastor Hwan), Giancarlo Esposito (Abdul Malik), Abubakr Ali (Hatty), Tiffany Boone, Tramell Tillman",
-        "genre": "Action, Crime, Drama, Thriller"
+        "description": "Facebook whistleblower Frances Haugen works with journalist Jeff Horwitz to expose the company's closely guarded secrets and confront the consequences of its practices.",
+        "director": "Aaron Sorkin",
+        "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Wunmi Mosaku, Betty Gilpin",
+        "genre": "Biography, Drama, Thriller"
       }
     },
     "9": {
-      "runtime_seconds": 5820,
+      "runtime_seconds": 5940,
       "anchor": "2026-10-11T13:22:45+02:00",
-      "confidence": "user_verified_runtime",
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Runner",
+        "title": "The Beast",
         "year": 2026,
-        "description": "A successful lawyer races across London after her son is abducted. Following increasingly cryptic orders from an unknown caller, she must make urgent decisions under pressure while trying to uncover who is controlling the ordeal.",
-        "director": "Kevin Macdonald",
-        "cast": "Gal Gadot",
-        "genre": "Action Thriller, Crime"
+        "description": "During an attempted coup, the US president must survive with the help of an injured Secret Service agent and an armored presidential limousine.",
+        "director": "Renny Harlin",
+        "cast": "Samuel L. Jackson, Joel Kinnaman, Guy Burnet",
+        "genre": "Action, Thriller"
       }
     },
     "10": {
-      "runtime_seconds": 7680,
+      "runtime_seconds": 6360,
       "anchor": "2026-10-11T13:44:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Uprising",
+        "title": "Way of the Warrior Kid",
         "year": 2026,
-        "description": "In plague-ravaged medieval England, a peasant's defiance of King Richard II ignites a rebellion against royal tyranny. As the revolt spreads, an ordinary man becomes an unexpected symbol of resistance in a struggle for justice.",
-        "director": "Paul Greengrass",
-        "cast": "Andrew Garfield",
-        "genre": "Historical Drama, Action"
+        "description": "A bullied middle-school student spends the summer learning discipline, confidence and resilience from his uncle, a former Navy SEAL.",
+        "director": "McG",
+        "cast": "Chris Pratt, Jude Hill, Linda Cardellini",
+        "genre": "Drama, Family, Adventure"
       }
     },
     "11": {
@@ -159,16 +159,16 @@
       }
     },
     "13": {
-      "runtime_seconds": 6240,
+      "runtime_seconds": 6360,
       "anchor": "2026-10-11T13:39:40+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Florist",
+        "title": "A Talent for Murder",
         "year": 2026,
-        "description": "A quiet horticulturist leads a secret double life as a professional assassin. When he befriends someone who has witnessed police corruption, his carefully concealed identity and the safety of those around him are placed at risk.",
-        "director": "Babak Najafi",
-        "cast": "Dennis Quaid, Jean Reno, Sky Katz",
-        "genre": "Action Thriller, Crime"
+        "description": "A fictional thriller involving crime novelist Patricia Highsmith and the sinister interplay between her writing and the lives of those around her.",
+        "director": "Anton Corbijn",
+        "cast": "Helen Mirren, Olivia Cooke, Alden Ehrenreich, Juliet Stevenson",
+        "genre": "Crime, Drama, Mystery, Thriller"
       }
     },
     "14": {
@@ -224,29 +224,29 @@
       }
     },
     "18": {
-      "runtime_seconds": 6480,
+      "runtime_seconds": 6060,
       "anchor": "2026-10-11T12:55:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Supergirl",
+        "title": "Your Mother Your Mother Your Mother",
         "year": 2026,
-        "description": "Kara Zor-El embarks on an interstellar journey after a violent encounter strikes close to home. Accompanied by an unlikely ally, she pursues justice and revenge across dangerous worlds while confronting the consequences of her past.",
-        "director": "Craig Gillespie",
-        "cast": "Milly Alcock, Matthias Schoenaerts, Eve Ridley, David Krumholtz, Jason Momoa",
-        "genre": "Superhero, Science Fiction, Action, Adventure"
+        "description": "After his wife dies, Latif, a devoutly religious contract killer and father, struggles to protect his children while navigating grief, faith and the consequences of his violent profession. As dangerous figures close in across Houston, he faces impossible choices about fatherhood, survival and the life he has built.",
+        "director": "Bassam Tariq",
+        "cast": "Mahershala Ali (Latif), John Cho (Pastor Hwan), Giancarlo Esposito (Abdul Malik), Abubakr Ali (Hatty), Tiffany Boone, Tramell Tillman",
+        "genre": "Action, Crime, Drama, Thriller"
       }
     },
     "19": {
-      "runtime_seconds": 5400,
+      "runtime_seconds": 5520,
       "anchor": "2026-10-11T13:21:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Dog Stars",
+        "title": "Primetime",
         "year": 2026,
-        "description": "In a world devastated by a catastrophic pandemic, Hig, a pilot living at a remote airfield, has built a guarded existence alongside Bangley, a tough military survivalist. Their fragile safety is disrupted when a mysterious radio transmission offers the possibility of other survivors. Driven by grief, curiosity and the hope of human connection, Hig risks everything to fly beyond the boundaries of his isolated refuge, confronting dangers that test his instinct for survival and his faith in humanity.",
-        "director": "Ridley Scott",
-        "cast": "Jacob Elordi, Josh Brolin, Margaret Qualley, Guy Pearce, Benedict Wong, Allison Janney",
-        "genre": "Science Fiction, Post-Apocalyptic Thriller, Drama"
+        "description": "In 2006, television host Chris Hansen sets out to make history with an ambitious undercover operation for To Catch a Predator. As the stakes rise and the operation goes disastrously wrong, his pursuit of ratings and fame becomes a troubling examination of sensationalism, ambition and the limits of televised justice.",
+        "director": "Lance Oppenheim",
+        "cast": "Robert Pattinson (Chris Hansen), Skyler Gisondo (Dan Plumb), Merritt Wever (Andie Bender), Phoebe Bridgers (Del), Matthew Maher (Xavier Von Erck)",
+        "genre": "Crime, Drama, Thriller"
       }
     },
     "20": {
@@ -315,16 +315,16 @@
       }
     },
     "25": {
-      "runtime_seconds": 5700,
+      "runtime_seconds": 8460,
       "anchor": "2026-10-11T12:54:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Love Hypothesis",
+        "title": "Verity",
         "year": 2026,
-        "description": "Graduate researcher Olive Smith impulsively kisses the notoriously intimidating Dr. Adam Carlsen to convince a friend she has moved on. The two agree to pretend they are dating, but their carefully calculated arrangement becomes complicated when real feelings begin to develop.",
-        "director": "Claire Scanlon",
-        "cast": "Lili Reinhart, Tom Bateman, Rachel Marsh",
-        "genre": "Romantic Comedy"
+        "description": "Struggling writer Lowen Ashleigh accepts a lucrative assignment to finish the books of bestselling author Verity Crawford, who can no longer complete her work. Staying at the isolated Crawford family estate, Lowen grows close to Verity's husband Jeremy but discovers a disturbing manuscript that appears to reveal terrible family secrets. As attraction, suspicion and fear intensify, Lowen struggles to distinguish truth from fiction and to understand whether the danger surrounding her is real or carefully orchestrated.",
+        "director": "Michael Showalter",
+        "cast": "Anne Hathaway, Dakota Johnson, Josh Hartnett, Ismael Cruz Córdova, Brady Wagner",
+        "genre": "Psychological Thriller, Mystery, Drama"
       }
     },
     "26": {
@@ -380,16 +380,16 @@
       }
     },
     "30": {
-      "runtime_seconds": 5100,
+      "runtime_seconds": 5880,
       "anchor": "2026-10-11T12:53:00+02:00",
-      "confidence": "user_verified_runtime",
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Tony",
+        "title": "Sense and Sensibility",
         "year": 2026,
-        "description": "At nineteen, Anthony Bourdain travels to Provincetown and unexpectedly enters the hectic world of a professional restaurant kitchen. The friendships, pressure and exhilaration of his first culinary experiences set him on a path that will change his life.",
-        "director": "Matt Johnson",
-        "cast": "Dominic Sessa, Antonio Banderas, Emilia Jones",
-        "genre": "Biography, Drama"
+        "description": "After their family fortunes change, sisters Elinor and Marianne Dashwood must navigate financial insecurity, social expectations and the uncertain prospect of marriage. Elinor tries to conceal her feelings behind composure and good judgment, while Marianne follows her heart with passionate openness. As each faces disappointment and unexpected possibilities, the sisters discover the value of balancing reason with emotion in this new adaptation of Jane Austen's beloved novel.",
+        "director": "Georgia Oakley",
+        "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane, George MacKay, Fiona Shaw",
+        "genre": "Period Drama, Romance"
       }
     }
   }
