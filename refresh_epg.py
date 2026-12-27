@@ -16,9 +16,14 @@ def stamp(dt):
     return dt.strftime("%Y%m%d%H%M%S %z")
 
 def main():
-    cfg = json.loads(CFG.read_text(encoding="utf-8"))["channels"]
+    schedule = json.loads(CFG.read_text(encoding="utf-8"))
+    cfg = schedule["channels"]
     tree = ET.parse(EPG)
     root = tree.getroot()
+    # Keep the XML source label aligned with the supplied lineup, not an old screenshot.
+    source_note = schedule.get("note", "").split(". ", 1)[0]
+    if source_note:
+        root.set("source-info-name", source_note)
     channel_ids = {ch.get("id") for ch in root.findall("channel")}
     if len(channel_ids) != 30 or len(cfg) != 30:
         raise RuntimeError("Expected 30 Sky Store channels.")
