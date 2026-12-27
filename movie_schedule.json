@@ -1,122 +1,154 @@
 {
   "timezone": "Europe/Warsaw",
-  "note": "Sky Store Premiere 1–30 lineup from 20 December 2026 screenshot. One all-day listing per channel. Runtime and anchor fields are legacy estimates; exact broadcast times are not confirmed.",
+  "note": "Sky Store Premiere 1–30 lineup from 27 December 2026 screenshot. One all-day listing per channel. Movie metadata checked against the listed studio, distributor and festival sources. Runtime and anchor fields are legacy timing metadata or published film-length estimates; exact broadcast times are not confirmed.",
   "channels": {
     "1": {
-      "runtime_seconds": 6360,
-      "anchor": "2026-10-11T12:31:35+02:00",
+      "runtime_seconds": 7680,
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Heart of the Beast",
+        "title": "I Play Rocky",
         "year": 2026,
-        "description": "After a devastating plane crash, Special Forces veteran James Belmont and his combat dog Odin are stranded in the remote Alaskan wilderness. Facing extreme weather, dwindling supplies and a dangerous journey through unforgiving terrain, the pair must rely on their training and enduring bond to survive.",
-        "director": "David Ayer",
-        "cast": "Brad Pitt (James Belmont), J.K. Simmons (Watkins), Anna Lambe",
-        "genre": "Action, Adventure, Survival Thriller"
+        "description": "In the 1970s, aspiring actor Sylvester Stallone writes a screenplay about an unlikely Philadelphia boxer, but the opportunity to sell it comes with a difficult choice. The studios are interested in the script while doubting the unknown actor's ability to carry the film himself. Refusing to give up the role he has imagined, Stallone puts his financial security and future career on the line. This dramatization follows the extraordinary struggle behind the creation of the original Rocky.",
+        "director": "Peter Farrelly",
+        "cast": "Anthony Ippolito (Sylvester Stallone), AnnaSophia Robb, Matt Dillon, Toby Kebbell, P.J. Byrne, Tracy Letts, Jay Duplass, Stephan James, Kiki Seto",
+        "genre": "Biography, Drama",
+        "sources": [
+          "https://www.aboutamazon.com/news/entertainment/i-play-rocky-trailer-cast-release-date-amazon-mgm-studios",
+          "https://sffilm.org/event/i-play-rocky/"
+        ]
       }
     },
     "2": {
-      "runtime_seconds": 5520,
-      "anchor": "2026-10-11T12:37:42+02:00",
-      "confidence": "unverified_placeholder",
+      "runtime_seconds": 7200,
+      "anchor": null,
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Clayface",
+        "title": "Ebenezer",
         "year": 2026,
-        "description": "A disfigured actor undergoes a radical treatment that transforms his body and threatens his identity, setting him on a path of revenge.",
-        "director": "James Watkins",
-        "cast": "Tom Rhys Harries, Naomi Ackie, Max Minghella, David Dencik, Eddie Marsan",
-        "genre": "Body Horror, Thriller"
+        "description": "In Victorian London, wealthy but bitter Ebenezer Scrooge has built a life around money rather than human connection. On Christmas Eve, mysterious supernatural visitors force him to revisit the choices that shaped him, witness the suffering around him and confront the possible consequences of his selfishness. Ti West's dark reimagining of Charles Dickens' classic ghost story explores whether even a man as hardened as Scrooge can change his fate.",
+        "director": "Ti West",
+        "cast": "Johnny Depp (Ebenezer Scrooge), Rupert Grint (Bob Cratchit), Andrea Riseborough (Christmas Past), Sam Claflin (Fred), Daisy Ridley (Clara), Arthur Conti, Ellie Bamber, Tramell Tillman, Ian McKellen",
+        "genre": "Fantasy, Drama, Gothic Horror",
+        "sources": [
+          "https://www.ebenezermovie.com/synopsis/",
+          "https://paramountglobalcontent.com/title/ebenezer-christmas-carol-a"
+        ]
       }
     },
     "3": {
-      "runtime_seconds": 5880,
-      "anchor": "2026-10-11T11:56:00+02:00",
-      "confidence": "unverified_placeholder",
+      "runtime_seconds": 6480,
+      "anchor": null,
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Other Mommy",
+        "title": "Hershey",
         "year": 2026,
-        "description": "A young girl named Bela befriends a disturbing supernatural presence that resembles her mother. Her family must confront the threat as it grows more dangerous.",
-        "director": "Rob Savage",
-        "cast": "Jessica Chastain, Arabella Olivia Clark",
-        "genre": "Psychological Horror, Supernatural Thriller"
+        "description": "Milton Hershey dreams of finding success in the confectionery business, but his early ventures end in financial ruin. With the support of his wife Catherine, known as Kitty, he keeps experimenting until his chocolate-making ambitions transform into a thriving enterprise. When Kitty's health deteriorates, the couple must consider what their success really means. Together they turn their attention towards creating opportunities for disadvantaged children and building a philanthropic legacy that will outlast them.",
+        "director": "Mark Waters",
+        "cast": "Finn Wittrock (Milton Hershey), Alexandra Daddario (Catherine 'Kitty' Hershey), Richard Kind, Alan Ruck, David Costabile, Michael Moreland Milligan",
+        "genre": "Biography, Historical Drama, Romance",
+        "sources": [
+          "https://www.angelstudiosdistribution.com/titles/hershey",
+          "https://www.angel.com/digital/hershey"
+        ]
       }
     },
     "4": {
-      "runtime_seconds": 5400,
+      "runtime_seconds": 7080,
       "anchor": "2026-10-11T11:38:05+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
         "title": "The Dog Stars",
         "year": 2026,
-        "description": "In a world devastated by a catastrophic pandemic, Hig, a pilot living at a remote airfield, has built a guarded existence alongside Bangley, a tough military survivalist. Their fragile safety is disrupted when a mysterious radio transmission offers the possibility of other survivors. Driven by grief, curiosity and the hope of human connection, Hig risks everything to fly beyond the boundaries of his isolated refuge, confronting dangers that test his instinct for survival and his faith in humanity.",
+        "description": "In a world devastated by a catastrophic pandemic, Hig, a pilot living at a remote airfield, has built a guarded existence alongside Bangley, a tough military survivalist. Their fragile safety is disrupted when a mysterious radio transmission offers the possibility of other survivors. Driven by grief, curiosity and the hope of human connection, Hig risks everything to fly beyond the boundaries of his refuge, confronting dangers that test his instinct for survival and his faith in humanity.",
         "director": "Ridley Scott",
-        "cast": "Jacob Elordi, Josh Brolin, Margaret Qualley, Guy Pearce, Benedict Wong, Allison Janney",
-        "genre": "Science Fiction, Post-Apocalyptic Thriller, Drama"
+        "cast": "Jacob Elordi (Hig), Josh Brolin (Bangley), Margaret Qualley, Guy Pearce, Benedict Wong, Allison Janney",
+        "genre": "Science Fiction, Post-Apocalyptic Thriller, Drama",
+        "sources": [
+          "https://www.20thcenturystudios.com/movies/the-dog-stars"
+        ]
       }
     },
     "5": {
-      "runtime_seconds": 6360,
-      "anchor": "2026-10-11T13:03:32+02:00",
+      "runtime_seconds": 6900,
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Forgotten Island",
+        "title": "Paper Tiger",
         "year": 2026,
-        "description": "Lifelong best friends Jo and Raissa are preparing to take different paths after high school when a mysterious portal transports them to Nakali, a fantastical island inhabited by creatures from Filipino mythology. With the help of an unlikely weredog companion named Raww, they face extraordinary friends and enemies, including the terrifying Manananggal. But escaping the island comes at a heartbreaking price: the memories of their friendship. The pair must find another way home before they forget each other forever.",
-        "director": "Joel Crawford, Januel Mercado",
-        "cast": "H.E.R., Liza Soberano, Dave Franco, Jenny Slate, Manny Jacinto, Dolly de Leon, Jo Koy, Ronny Chieng, Lea Salonga",
-        "genre": "Animation, Fantasy, Adventure, Family"
+        "description": "In 1986 New York, engineer Irwin Pearl is persuaded by his charismatic older brother Gary, a former police officer, to join a potentially lucrative business venture. The arrangement draws them into dealings with Russian organized crime and places Irwin's family in increasing jeopardy. As his wife Hester faces difficulties of her own, Irwin finds himself caught between the obligations of marriage and loyalty to his brother. A seemingly promising route to financial security becomes a devastating test of family bonds.",
+        "director": "James Gray",
+        "cast": "Adam Driver (Gary Pearl), Miles Teller (Irwin Pearl), Scarlett Johansson (Hester Pearl), Gavin Goudey, Roman Engel",
+        "genre": "Crime, Drama, Thriller",
+        "sources": [
+          "https://www.neonrated.com/film/paper-tiger",
+          "https://www.filmlinc.org/nyff2026/films/paper-tiger/"
+        ]
       }
     },
     "6": {
       "runtime_seconds": 6720,
-      "anchor": "2026-10-11T12:26:45+02:00",
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Resident Evil",
+        "title": "Trust Me, I'm a Doctor",
         "year": 2026,
-        "description": "Medical courier Bryan becomes trapped in a nightmarish chain of events as a seemingly ordinary delivery descends into chaos. Forced to confront horrifying dangers, he fights to survive in this new standalone interpretation of the Resident Evil universe.",
-        "director": "Zach Cregger",
-        "cast": "Austin Abrams (Bryan), Zach Cherry, Kali Reis, Paul Walter Hauser",
-        "genre": "Horror, Action, Science Fiction"
+        "description": "Physician Sandeep Kapoor's professional life changes when he becomes involved in the medical care of celebrity Anna Nicole Smith. Her complicated life brings him into an unfamiliar world of fame, scrutiny and difficult ethical decisions. Following Smith's death, public attention turns against Kapoor as prosecutors bring criminal charges and the press pursues the story relentlessly. Inspired by real events, the film examines celebrity culture, professional responsibility and the personal cost of defending one's reputation.",
+        "director": "Thane Economou",
+        "cast": "Kal Penn (Dr. Sandeep Kapoor), Abbie Cornish, Linda Hamilton, David Julian Hirsh, Dhirendra, Ronica Sajnani, Jordan Kronis, Al Sapienza",
+        "genre": "Biography, Drama, Comedy",
+        "sources": [
+          "https://www.universalpicturesathome.com/movies/trust-me-im-a-doctor"
+        ]
       }
     },
     "7": {
-      "runtime_seconds": 6600,
-      "anchor": "2026-10-11T12:36:30+02:00",
+      "runtime_seconds": 5400,
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Madden",
+        "title": "Victorian Psycho",
         "year": 2026,
-        "description": "The story of John Madden's career from championship football coach to celebrated broadcaster and the creation of the Madden NFL video game franchise.",
-        "director": "David O. Russell",
-        "cast": "Nicolas Cage, Christian Bale, Kathryn Hahn, Sienna Miller, John Mulaney",
-        "genre": "Biography, Sports, Drama"
+        "description": "In 1858, governess Winifred Notty arrives at the secluded Ensor House to educate the children of a wealthy household. Behind her carefully maintained manners and dutiful exterior, she conceals disturbing impulses that threaten the family and its servants. As members of the household begin to vanish, the genteel facade of the estate starts to collapse. Adapted from Virginia Feito's novel, this unsettling period thriller combines gothic atmosphere with a dark examination of repression and class.",
+        "director": "Zachary Wigon",
+        "cast": "Maika Monroe (Winifred Notty), Thomasin McKenzie, Jason Isaacs, Ruth Wilson, Jacobi Jupe, Evie Templeton, Barry O'Connor",
+        "genre": "Gothic Horror, Psychological Thriller, Drama",
+        "sources": [
+          "https://www.festival-cannes.com/en/f/victorian-psycho/"
+        ]
       }
     },
     "8": {
-      "runtime_seconds": 6060,
-      "anchor": "2026-10-11T12:11:55+02:00",
-      "confidence": "unverified_placeholder",
+      "runtime_seconds": 6420,
+      "anchor": null,
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Social Reckoning",
+        "title": "The Cat in the Hat",
         "year": 2026,
-        "description": "Facebook whistleblower Frances Haugen works with journalist Jeff Horwitz to expose the company's closely guarded secrets and confront the consequences of its practices.",
-        "director": "Aaron Sorkin",
-        "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Wunmi Mosaku, Betty Gilpin",
-        "genre": "Biography, Drama, Thriller"
+        "description": "Siblings Gabby and Sebastian are struggling to feel at home after moving to a different town. The Cat in the Hat, a wildly inventive agent of an organization devoted to sparking imagination, is assigned to brighten their lives. His grand ideas soon escalate into an unpredictable adventure filled with fantastical creatures and magical mishaps. With his prized hat and future at the organization in jeopardy, the Cat must find a way to help the children without letting his own enthusiasm overwhelm them.",
+        "director": "Erica Rivinoja, Alessandro Carloni",
+        "cast": "Bill Hader (The Cat in the Hat), Xochitl Gomez (Gabby), Tiago Martinez (Sebastian), America Ferrera, Matt Berry, Quinta Brunson, Giancarlo Esposito, Bowen Yang, Paula Pell, Tituss Burgess",
+        "genre": "Animation, Adventure, Comedy, Family, Fantasy",
+        "sources": [
+          "https://www.catinthehatfilm.com/synopsis/",
+          "https://tv.apple.com/pl/movie/the-cat-in-the-hat/umc.cmc.4ivn5ix0n32h6xrvf4d53miqh"
+        ]
       }
     },
     "9": {
-      "runtime_seconds": 5940,
-      "anchor": "2026-10-11T13:22:45+02:00",
+      "runtime_seconds": 6120,
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Beast",
+        "title": "As Good as Dead 2",
         "year": 2026,
-        "description": "During an attempted coup, the US president must survive with the help of an injured Secret Service agent and an armored presidential limousine.",
-        "director": "Renny Harlin",
-        "cast": "Samuel L. Jackson, Joel Kinnaman, Guy Burnet",
-        "genre": "Action, Thriller"
+        "description": "DEA agent Bryant Powell survives an attempt on his life, only to learn that his former adversary Sonny Kilbane has become a target of his own powerful associates. Bryant needs Kilbane alive to testify, so he undertakes the dangerous task of getting the imprisoned man to safety. With killers pursuing the pair across the US-Mexico border, the unlikely allies must put aside their past and stay ahead of the people determined to silence them.",
+        "director": "Marc Clebanoff",
+        "cast": "Michael Jai White (Bryant Powell), Tom Berenger (Sonny Kilbane), Ronnie Gene Blevins, Guillermo Ivan",
+        "genre": "Action, Thriller",
+        "sources": [
+          "https://www.samuelgoldwynfilms.com/press-detail/?filmname=as-good-as-dead-2"
+        ]
       }
     },
     "10": {
@@ -126,62 +158,81 @@
       "movie": {
         "title": "Way of the Warrior Kid",
         "year": 2026,
-        "description": "A bullied middle-school student spends the summer learning discipline, confidence and resilience from his uncle, a former Navy SEAL.",
+        "description": "Marc dreads middle school, where bullies and his own insecurities have left him struggling with friendships, schoolwork and physical education. When his injured Uncle Jake, a Navy SEAL, comes to stay with Marc and his mother for the summer, he develops a training programme to help his nephew build confidence. Their lessons go beyond physical strength, challenging Marc to face his fears and Jake to deal with his own difficulties. Based on Jocko Willink's novel, the film is a story about discipline, courage and family.",
         "director": "McG",
-        "cast": "Chris Pratt, Jude Hill, Linda Cardellini",
-        "genre": "Drama, Family, Adventure"
+        "cast": "Chris Pratt (Uncle Jake), Jude Hill (Marc), Linda Cardellini (Sarah), Levi McConaughey",
+        "genre": "Family, Drama, Coming-of-Age",
+        "sources": [
+          "https://www.apple.com/tv-pr/originals/way-of-the-warrior-kid/"
+        ]
       }
     },
     "11": {
-      "runtime_seconds": 5820,
-      "anchor": "2026-10-11T13:26:35+02:00",
+      "runtime_seconds": 7740,
+      "anchor": null,
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Spa Weekend",
+        "title": "Digger",
         "year": 2026,
-        "description": "Three friends hope to relax and reconnect during a luxurious spa getaway. Their plans unravel when a notoriously chaotic fourth friend joins them, transforming the peaceful weekend into a series of unpredictable mishaps.",
-        "director": "Jon Lucas, Scott Moore",
-        "cast": "Leslie Mann, Isla Fisher, Michelle Buteau, Anna Faris",
-        "genre": "Comedy"
+        "description": "Digger Rockwell is a hugely influential oil tycoon who has spent his life bending facts and public opinion to his own advantage. When a catastrophe connected to his decisions threatens humanity, he launches a desperate campaign to cast himself as the person who can rescue the world. As the situation escapes his control, his elaborate self-image comes into conflict with reality. This dark satire explores arrogance, unchecked power and the consequences of refusing to acknowledge responsibility.",
+        "director": "Alejandro González Iñárritu",
+        "cast": "Tom Cruise (Digger Rockwell), Riz Ahmed (Ganesh), John Goodman, Sandra Hüller, Michael Stuhlbarg, Jesse Plemons, Emma D'Arcy, Sophie Wilde, Robert John Burke, Burn Gorman",
+        "genre": "Dark Comedy, Satire, Drama",
+        "sources": [
+          "https://www.diggermovie.com/",
+          "https://tv.apple.com/pl/movie/digger/umc.cmc.65rojvduq1urqor9zvraro48w?l=pl"
+        ]
       }
     },
     "12": {
-      "runtime_seconds": 7560,
-      "anchor": "2026-10-11T12:23:55+02:00",
-      "confidence": "user_verified_runtime",
+      "runtime_seconds": 5400,
+      "anchor": null,
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Matchbox: The Movie",
+        "title": "Killing Castro",
         "year": 2026,
-        "description": "A group of childhood friends reunites after years apart, only to become entangled in a dangerous international conspiracy. Their reunion turns into a fast-moving adventure as they try to outwit their pursuers and prevent a threat with worldwide consequences.",
-        "director": "Sam Hargrave",
-        "cast": "John Cena, Jessica Biel, Arturo Castro",
-        "genre": "Action, Adventure, Comedy"
+        "description": "In 1960, Cuban leader Fidel Castro travels to New York to attend the United Nations amid intense Cold War tensions. His decision to stay in Harlem following an invitation from Malcolm X draws international politics into the lives of local residents and attracts the attention of intelligence agencies and organized crime. A young translator, a hotel worker and a CIA operative become entangled in competing interests surrounding Castro's visit. The fictionalized political thriller reimagines an extraordinary episode of diplomatic history.",
+        "director": "Eif Rivera",
+        "cast": "Diego Boneta (Fidel Castro), Xolo Maridueña, KiKi Layne, Al Pacino, Kendrick Sampson (Malcolm X), Alexander Ludwig, Ron Livingston, Nicole Beharie, Titus Welliver, Frankie Faison",
+        "genre": "Historical Drama, Political Thriller",
+        "sources": [
+          "https://www.lionsgate.com/movies/killing-castro",
+          "https://tribecafilm.com/festival/archive/killing-castro-2026"
+        ]
       }
     },
     "13": {
-      "runtime_seconds": 6360,
+      "runtime_seconds": 6300,
       "anchor": "2026-10-11T13:39:40+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
         "title": "A Talent for Murder",
         "year": 2026,
-        "description": "A fictional thriller involving crime novelist Patricia Highsmith and the sinister interplay between her writing and the lives of those around her.",
+        "description": "In 1995, celebrated crime novelist Patricia Highsmith lives in relative seclusion in the Swiss Alps. Her publisher sends young editor Edward Ridgeway to persuade her to write another book featuring Tom Ripley. Highsmith proposes an unsettling arrangement that blurs the distinction between literary invention and reality, drawing Edward into an increasingly elaborate psychological contest. Neither can be sure how much the other knows or whose story is really unfolding. The film offers a fictional portrait of the author and her fascination with moral ambiguity.",
         "director": "Anton Corbijn",
-        "cast": "Helen Mirren, Olivia Cooke, Alden Ehrenreich, Juliet Stevenson",
-        "genre": "Crime, Drama, Mystery, Thriller"
+        "cast": "Helen Mirren (Patricia Highsmith), Alden Ehrenreich (Edward Ridgeway), Olivia Cooke (Clementine Balfour), Juliet Stevenson, James Faulkner, Bríd Brennan",
+        "genre": "Crime, Drama, Mystery, Psychological Thriller",
+        "sources": [
+          "https://www.filmfesthamburg.de/en/film-info/a-talent-for-murder/",
+          "https://filmsandfestivals.britishcouncil.org/projects/a-talent-for-murder"
+        ]
       }
     },
     "14": {
-      "runtime_seconds": 5280,
-      "anchor": "2026-10-11T13:16:35+02:00",
+      "runtime_seconds": 6000,
+      "anchor": "2026-10-11T12:31:35+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Incomer",
+        "title": "Heart of the Beast",
         "year": 2026,
-        "description": "On an isolated Scottish island, siblings Isla and Sandy live according to their own unusual customs, hunting birds and speaking of mythical beings. Their secluded existence is disrupted when an awkward government official arrives with orders to relocate them.",
-        "director": "",
-        "cast": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke",
-        "genre": "Comedy, Drama"
+        "description": "After a devastating plane crash, Special Forces veteran James Belmont and his combat dog Odin are stranded in the remote Alaskan wilderness. Facing extreme weather, dwindling supplies and a dangerous journey through unforgiving terrain, the pair must rely on their training and instincts to survive. As their ordeal becomes more desperate, the loyalty between the two partners gives Belmont a reason to keep fighting against overwhelming odds.",
+        "director": "David Ayer",
+        "cast": "Brad Pitt (James Belmont), J.K. Simmons (Watkins), Anna Lambe",
+        "genre": "Action, Adventure, Survival Thriller",
+        "sources": [
+          "https://www.paramountmovies.com/movies/heart-of-the-beast",
+          "https://www.heartofthebeastmovie.co.uk/synopsis/"
+        ]
       }
     },
     "15": {
@@ -191,10 +242,13 @@
       "movie": {
         "title": "Spider-Man: Brand New Day",
         "year": 2026,
-        "description": "Four years after everyone forgot Peter Parker, he lives alone and devotes himself entirely to protecting New York as Spider-Man. As a troubling pattern of crimes emerges, the pressure of his double life brings unexpected changes and draws him toward a formidable new adversary.",
+        "description": "Peter Parker has been erased from the memories of everyone he once knew and now devotes his life to protecting New York as Spider-Man. Watching his old friends build lives without him takes a psychological toll, while an unexpected transformation begins to alter his abilities. A new enemy threatens the city and the people he still loves, forcing Peter to confront a danger that is difficult even to perceive. He must come to terms with his changing powers and his isolation before he can protect those who no longer remember him.",
         "director": "Destin Daniel Cretton",
-        "cast": "Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Mark Ruffalo",
-        "genre": "Superhero, Action, Adventure, Science Fiction"
+        "cast": "Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Florence Pugh, Tramell Tillman, Michael Mando, Rosario Dawson, Mark Ruffalo",
+        "genre": "Superhero, Action, Adventure, Science Fiction",
+        "sources": [
+          "https://spidermanbrandnewday.movie/synopsis/"
+        ]
       }
     },
     "16": {
@@ -204,49 +258,63 @@
       "movie": {
         "title": "Tenzing",
         "year": 2026,
-        "description": "The remarkable true story of Tenzing Norgay, whose life and determination led him to the summit of Mount Everest. Alongside Edmund Hillary, he attempts a historic ascent while confronting the physical danger and human cost of high-altitude exploration.",
+        "description": "An accomplished Himalayan climber, Tenzing Norgay dreams of reaching the summit of the sacred mountain known in the West as Everest. With encouragement from his wife Dawa and the support of expedition secretary Jill Henderson, he fights to be recognized as a climber in his own right on the British expedition. His partnership with Edmund Hillary is tested by the dangers of the ascent and the social hierarchies surrounding the expedition. Based on true events, the film follows the personal, spiritual and historic significance of their achievement.",
         "director": "Jennifer Peedom",
-        "cast": "Genden Phuntsok, Tom Hiddleston, Willem Dafoe, Caitríona Balfe",
-        "genre": "Biography, Adventure, Drama"
+        "cast": "Genden Phuntsok (Tenzing Norgay), Tom Hiddleston (Edmund Hillary), Willem Dafoe (John Hunt), Caitríona Balfe (Jill Henderson), Thinley Lhamo (Dawa), Tenzin Dalha",
+        "genre": "Biography, Adventure, Historical Drama",
+        "sources": [
+          "https://www.tenzing.film/"
+        ]
       }
     },
     "17": {
-      "runtime_seconds": 5940,
-      "anchor": "2026-10-11T13:37:00+02:00",
+      "runtime_seconds": 6720,
+      "anchor": "2026-10-11T12:26:45+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The End of Oak Street",
+        "title": "Resident Evil",
         "year": 2026,
-        "description": "A mysterious cosmic event transports the Platt family's ordinary suburban neighborhood to an unknown and hostile place. Surrounded by extraordinary dangers, the family must set aside its internal tensions and work together to find a way to survive.",
-        "director": "David Robert Mitchell",
-        "cast": "Anne Hathaway, Ewan McGregor, Maisy Stella, Christian Convery",
-        "genre": "Science Fiction, Mystery, Thriller"
+        "description": "Medical courier Bryan sets out on an apparently ordinary job in Raccoon City, only to find himself caught in the chaos unleashed by a viral outbreak. As the city becomes a nightmare and familiar surroundings turn hostile, he must find a way through a succession of terrifying encounters. With society collapsing around him, each decision becomes a matter of survival. This standalone reimagining of the Resident Evil universe introduces a new protagonist to the world of the Capcom games.",
+        "director": "Zach Cregger",
+        "cast": "Austin Abrams (Bryan), Zach Cherry, Kali Reis, Paul Walter Hauser",
+        "genre": "Horror, Action, Science Fiction",
+        "sources": [
+          "https://residentevil.movie/",
+          "https://www.sonypictures.com/movies/residentevil8"
+        ]
       }
     },
     "18": {
-      "runtime_seconds": 6060,
+      "runtime_seconds": 6720,
       "anchor": "2026-10-11T12:55:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
         "title": "Your Mother Your Mother Your Mother",
         "year": 2026,
-        "description": "After his wife dies, Latif, a devoutly religious contract killer and father, struggles to protect his children while navigating grief, faith and the consequences of his violent profession. As dangerous figures close in across Houston, he faces impossible choices about fatherhood, survival and the life he has built.",
+        "description": "Latif, a deeply religious contract killer and father, has long struggled to reconcile his faith with the violence of his profession. After his wife's death, the fragile balance he has maintained collapses and he finds himself on a desperate journey through Houston to keep his children safe. As threats close in, his beliefs and responsibilities collide, forcing him to reckon with the choices that have shaped his family. The film combines a tense crime story with an intimate exploration of grief and fatherhood.",
         "director": "Bassam Tariq",
-        "cast": "Mahershala Ali (Latif), John Cho (Pastor Hwan), Giancarlo Esposito (Abdul Malik), Abubakr Ali (Hatty), Tiffany Boone, Tramell Tillman",
-        "genre": "Action, Crime, Drama, Thriller"
+        "cast": "Mahershala Ali (Latif), Giancarlo Esposito, John Cho, Tramell Tillman, Tiffany Boone, Abubakr Ali",
+        "genre": "Action, Crime, Drama, Thriller",
+        "sources": [
+          "https://www.ciffcalgary.ca/films/2026/your-mother-your-mother-your-mother",
+          "https://www.chicagofilmfestival.com/film/yourmother-yourmother-yourmother/"
+        ]
       }
     },
     "19": {
-      "runtime_seconds": 5520,
-      "anchor": "2026-10-11T13:21:00+02:00",
+      "runtime_seconds": 6360,
+      "anchor": "2026-10-11T13:03:32+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Primetime",
+        "title": "Forgotten Island",
         "year": 2026,
-        "description": "In 2006, television host Chris Hansen sets out to make history with an ambitious undercover operation for To Catch a Predator. As the stakes rise and the operation goes disastrously wrong, his pursuit of ratings and fame becomes a troubling examination of sensationalism, ambition and the limits of televised justice.",
-        "director": "Lance Oppenheim",
-        "cast": "Robert Pattinson (Chris Hansen), Skyler Gisondo (Dan Plumb), Merritt Wever (Andie Bender), Phoebe Bridgers (Del), Matthew Maher (Xavier Von Erck)",
-        "genre": "Crime, Drama, Thriller"
+        "description": "Lifelong best friends Jo and Raissa are preparing to take different paths after high school when a mysterious portal transports them to Nakali, a fantastical island inhabited by creatures from Filipino mythology. With the help of an unlikely weredog companion named Raww, they encounter extraordinary allies and enemies, including the feared Manananggal. But escaping the island comes at a heartbreaking price: the memories of their friendship. The pair must find another route home before they lose the bond that has defined their lives.",
+        "director": "Joel Crawford, Januel Mercado",
+        "cast": "H.E.R. (Jo), Liza Soberano (Raissa), Dave Franco (Raww), Jenny Slate, Manny Jacinto, Dolly de Leon, Jo Koy, Ronny Chieng, Lea Salonga",
+        "genre": "Animation, Fantasy, Adventure, Family",
+        "sources": [
+          "https://prod.dreamworks.com/movies/forgotten-island"
+        ]
       }
     },
     "20": {
@@ -256,23 +324,30 @@
       "movie": {
         "title": "The Weight",
         "year": 2026,
-        "description": "In 1933 Oregon, Samuel Murphy is separated from his daughter and sent to a brutal work camp. Offered an early release in exchange for smuggling gold through treacherous wilderness, he faces betrayal and danger on a desperate journey home.",
+        "description": "In Depression-era Oregon, Samuel Murphy is separated from his daughter and sent to a harsh prison camp. Warden Clancy makes him a tempting offer: cooperate with a dangerous group of prisoners to carry gold away from a remote mine, and he can earn his freedom. Their expedition through hostile wilderness exposes greed, mistrust and competing loyalties. For Samuel, survival is not simply a matter of escaping prison, but of finding his way back to his child.",
         "director": "Padraic McKinley",
-        "cast": "Ethan Hawke, Russell Crowe, Julia Jones, Austin Amelio, Avi Nash",
-        "genre": "Historical Drama, Survival Thriller"
+        "cast": "Ethan Hawke (Samuel Murphy), Russell Crowe (Warden Clancy), Julia Jones, Austin Amelio, Avi Nash",
+        "genre": "Historical Drama, Survival Thriller",
+        "sources": [
+          "https://www.youtube.com/watch?v=7YpuMymmiJ8"
+        ]
       }
     },
     "21": {
-      "runtime_seconds": 10320,
+      "runtime_seconds": 10380,
       "anchor": "2026-10-11T12:51:30+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
         "title": "The Odyssey",
         "year": 2026,
-        "description": "After the fall of Troy, Odysseus begins an epic voyage home to Ithaca and his waiting family. His journey takes him through seas ruled by gods and monsters, where encounters with a Cyclops, enchantresses and deadly temptations test his ingenuity and endurance.",
+        "description": "After the fall of Troy, Odysseus begins a perilous voyage home to Ithaca, where his wife Penelope and son Telemachus await his return. His journey through the ancient Mediterranean takes him into the realm of gods, monsters, enchantments and deadly temptations. As obstacles threaten his crew and prolong his absence, his ingenuity, endurance and loyalty are repeatedly put to the test. Christopher Nolan adapts Homer's foundational epic of mortality, identity and the struggle to return home.",
         "director": "Christopher Nolan",
-        "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Lupita Nyong'o, Zendaya, Charlize Theron",
-        "genre": "Epic, Adventure, Fantasy, Drama"
+        "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Lupita Nyong'o, Samantha Morton, Zendaya, Charlize Theron",
+        "genre": "Epic, Adventure, Fantasy, Drama",
+        "sources": [
+          "https://www.odysseymovie.com/synopsis/",
+          "https://www.universalpicturesathome.com/movies/the-odyssey-2026"
+        ]
       }
     },
     "22": {
@@ -282,10 +357,13 @@
       "movie": {
         "title": "Ali G: Who Iz I?",
         "year": 2026,
-        "description": "After discovering that his longtime girlfriend Julie is eight months pregnant, Ali G heads to America in a chaotic bid to revive his celebrity career and earn money for his growing family. His outrageous encounters with real people turn the journey into a provocative mockumentary about fame, identity and impending fatherhood.",
+        "description": "Having spent years living comfortably out of the spotlight, Ali G is startled to discover that his longtime girlfriend Julie is expecting a baby. Worried about supporting a family, he goes to America hoping to rediscover the fame and fortune he believes he deserves. His delusions of celebrity grandeur bring him into a series of absurd encounters with real people and unexpected adversaries. What begins as a ridiculous plan for a comeback soon carries much more personal stakes.",
         "director": "Sacha Baron Cohen",
-        "cast": "Sacha Baron Cohen (Ali G), Morgana Robinson (Julie), Alpha Miknas (Manu), Clive Russell (Malcolm 'Rocky' Atkins)",
-        "genre": "Comedy, Mockumentary"
+        "cast": "Sacha Baron Cohen (Ali G), Morgana Robinson (Julie), Alpha Miknas, Clive Russell",
+        "genre": "Comedy, Mockumentary, Satire",
+        "sources": [
+          "https://www.sonypictures.co.uk/index.php/movies/ali-g-who-iz-i"
+        ]
       }
     },
     "23": {
@@ -295,23 +373,30 @@
       "movie": {
         "title": "Insidious: Out of the Further",
         "year": 2026,
-        "description": "Gemma, a young mother raising her daughter in her childhood home, discovers she can enter the Further, a terrifying realm inhabited by lost souls and malevolent entities. But her extraordinary ability has a dangerous consequence: she can bring its inhabitants back into the living world. As sinister forces target her family, Gemma must confront the nightmare she has unleashed.",
+        "description": "Gemma, a young mother raising her daughter in her childhood home, discovers she has the ability to enter the Further, a frightening realm populated by lost souls and sinister entities. When a malevolent presence pursues her, she realizes that her gift can also bring beings from that world into her own. As the boundary between the two realities weakens, Gemma and her family find themselves exposed to a new kind of supernatural danger. The return of Elise Rainier connects this family's nightmare to the wider Insidious mythology.",
         "director": "Jacob Chase",
-        "cast": "Amelia Eve (Gemma Hall), Island Austin (Maya Hall), Lin Shaye (Elise Rainier), Brandon Perea, Maisie Richardson-Sellers, Sam Spruell",
-        "genre": "Horror, Supernatural Thriller"
+        "cast": "Amelia Eve (Gemma), Brandon Perea, Maisie Richardson-Sellers, Sam Spruell, Laura Gordon, Island Austin, Lin Shaye (Elise Rainier)",
+        "genre": "Horror, Supernatural Thriller",
+        "sources": [
+          "https://insidious.movie/synopsis/",
+          "https://www.blumhouse.com/film/insidious-out-of-the-further"
+        ]
       }
     },
     "24": {
-      "runtime_seconds": 6900,
-      "anchor": "2026-10-11T12:17:00+02:00",
-      "confidence": "published_runtime_estimate",
+      "runtime_seconds": 5520,
+      "anchor": "2026-10-11T12:37:42+02:00",
+      "confidence": "unverified_placeholder",
       "movie": {
-        "title": "Fall 2: Deadpoint",
+        "title": "Clayface",
         "year": 2026,
-        "description": "Still mourning her sister Shiloh, Jax joins her sister's daring friend Luce for a dangerous climb on Thailand's Mount Kwan. A rockslide leaves the women stranded high above the ground on a narrow walkway, forcing Jax to confront grief and fear as they struggle to survive.",
-        "director": "Michael and Peter Spierig",
-        "cast": "Harriet Slater, Arsema Thomas",
-        "genre": "Survival Thriller, Adventure"
+        "description": "Matt Hagen has risen from an impoverished childhood in Gotham to become a successful Hollywood actor. A brutal encounter with a criminal leaves him severely disfigured, destroying the appearance on which his career depends and isolating him from those he once trusted. He turns to an experimental treatment that offers an extraordinary physical transformation, but it brings disturbing consequences for his mind and sense of identity. His attempt to reclaim his old life leads him towards obsession and revenge in this DC villain origin story.",
+        "director": "James Watkins",
+        "cast": "Tom Rhys Harries (Matt Hagen), Naomi Ackie, David Dencik, Max Minghella, Eddie Marsan, Nancy Carroll, Joshua James",
+        "genre": "Body Horror, Thriller, Supernatural",
+        "sources": [
+          "https://www.clayfacemovie.com/synopsis/"
+        ]
       }
     },
     "25": {
@@ -321,75 +406,98 @@
       "movie": {
         "title": "Verity",
         "year": 2026,
-        "description": "Struggling writer Lowen Ashleigh accepts a lucrative assignment to finish the books of bestselling author Verity Crawford, who can no longer complete her work. Staying at the isolated Crawford family estate, Lowen grows close to Verity's husband Jeremy but discovers a disturbing manuscript that appears to reveal terrible family secrets. As attraction, suspicion and fear intensify, Lowen struggles to distinguish truth from fiction and to understand whether the danger surrounding her is real or carefully orchestrated.",
+        "description": "Struggling writer Lowen Ashleigh accepts a lucrative assignment to finish the books of bestselling author Verity Crawford, who can no longer complete her work. Staying at the isolated Crawford family estate, Lowen grows close to Verity's husband Jeremy but discovers disturbing autobiographical notes that appear to reveal terrible family secrets. As attraction, suspicion and fear intensify, Lowen struggles to distinguish truth from fiction and to understand whether the danger surrounding her is real or carefully orchestrated.",
         "director": "Michael Showalter",
-        "cast": "Anne Hathaway, Dakota Johnson, Josh Hartnett, Ismael Cruz Córdova, Brady Wagner",
-        "genre": "Psychological Thriller, Mystery, Drama"
+        "cast": "Anne Hathaway (Verity Crawford), Dakota Johnson (Lowen Ashleigh), Josh Hartnett (Jeremy Crawford), Ismael Cruz Córdova, Brady Wagner",
+        "genre": "Psychological Thriller, Mystery, Drama",
+        "sources": [
+          "https://www.aboutamazon.com/news/entertainment/verity-colleen-hoover-amazon-mgm-studios",
+          "https://www.youtube.com/watch?v=2l3rfJVPjRY"
+        ]
       }
     },
     "26": {
-      "runtime_seconds": 5040,
-      "anchor": "2026-10-11T12:55:00+02:00",
-      "confidence": "user_verified_runtime",
+      "runtime_seconds": 6360,
+      "anchor": null,
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "The Fix",
+        "title": "Whalefall",
         "year": 2026,
-        "description": "After the war in Afghanistan, a group of disillusioned former CIA operatives heads to Tehran in pursuit of a lucrative score. Their dangerous plan unfolds amid divided loyalties and the risks of operating in hostile territory.",
-        "director": "Guy Moshe",
-        "cast": "Liam Neeson, Zachary Levi",
-        "genre": "Action Thriller, Crime"
+        "description": "After the death of his father Mitt, young diver Jay Gardiner travels to the California coast in the hope of recovering his remains. During the dive he is accidentally swallowed by a gigantic sperm whale, trapping him in an almost unimaginably hostile environment with a rapidly dwindling air supply. As he struggles to escape, memories of his complicated relationship with his father return and the knowledge Mitt passed on takes on new significance. The fight for survival also becomes an emotional reckoning with grief and regret.",
+        "director": "Brian Duffield",
+        "cast": "Austin Abrams (Jay Gardiner), Josh Brolin (Mitt Gardiner), Elisabeth Shue, John Ortiz, Jane Levy, Emily Rudd",
+        "genre": "Survival, Thriller, Drama",
+        "sources": [
+          "https://www.20thcenturystudios.com/movies/whalefall",
+          "https://www.disneyplus.com/explore/articles/whalefall-movie"
+        ]
       }
     },
     "27": {
-      "runtime_seconds": 6600,
-      "anchor": "2026-10-11T12:53:00+02:00",
-      "confidence": "published_runtime_estimate",
+      "runtime_seconds": 5880,
+      "anchor": "2026-10-11T11:56:00+02:00",
+      "confidence": "unverified_placeholder",
       "movie": {
-        "title": "Onslaught",
+        "title": "Other Mommy",
         "year": 2026,
-        "description": "A unit of genetically enhanced soldiers breaks free in the desert, turning an isolated landscape into a deadly hunting ground. An Army sniper fights to protect her young daughter while facing attackers whose strength and training make escape almost impossible.",
-        "director": "Adam Wingard",
-        "cast": "Adria Arjona, Dan Stevens, Eric Wareheim",
-        "genre": "Action, Science Fiction, Horror"
+        "description": "Young Bela develops a secret relationship with a disturbing visitor in her own home, an entity that resembles her mother but is clearly something else. At first the presence seems like a strange companion, yet its influence gradually becomes more threatening and the familiar safety of the house begins to disappear. As Bela's family struggles to understand what is happening, the children's perspective and the unsettling double image of motherhood turn domestic life into a nightmare. Based on Josh Malerman's novel Incidents Around the House.",
+        "director": "Rob Savage",
+        "cast": "Jessica Chastain (Bela's mother / Other Mommy), Arabella Olivia Clark (Bela), Jay Duplass (Daddo), Dichen Lachman, Arian Moayed, Karen Allen",
+        "genre": "Psychological Horror, Supernatural Thriller",
+        "sources": [
+          "https://www.universalpictures.com/movies/other-mommy/synopsis/"
+        ]
       }
     },
     "28": {
-      "runtime_seconds": 5880,
-      "anchor": "2026-10-11T12:53:00+02:00",
+      "runtime_seconds": 7560,
+      "anchor": "2026-10-11T12:23:55+02:00",
       "confidence": "user_verified_runtime",
       "movie": {
-        "title": "By Any Means",
+        "title": "Matchbox: The Movie",
         "year": 2026,
-        "description": "In 1960s Mississippi, a young FBI agent investigating the murders of civil rights leaders joins forces with notorious Mafia hitman Greg Scarpa. Their unlikely alliance blurs the boundary between justice and vengeance.",
-        "director": "Elegance Bratton",
-        "cast": "Yahya Abdul-Mateen II, Mark Wahlberg, Nicole Beharie, Josh Lucas, Giancarlo Esposito",
-        "genre": "Crime Thriller, Drama"
+        "description": "A group of childhood friends have settled into separate adult lives when Sean, their former leader and now an undercover CIA agent, unexpectedly returns to their small town. His dangerous work catches the group in an international crisis, sending them far from home on a frantic adventure. With enemies pursuing them and a major threat at stake, the friends must rediscover the trust and teamwork they shared years earlier. Inspired by Mattel's toy vehicles, the film combines global action with friendship and comedy.",
+        "director": "Sam Hargrave",
+        "cast": "John Cena (Sean), Jessica Biel, Sam Richardson, Arturo Castro, Teyonah Parris, Danai Gurira, Corey Stoll",
+        "genre": "Action, Adventure, Comedy",
+        "sources": [
+          "https://www.apple.com/tv-pr/originals/matchbox-the-movie/",
+          "https://investors.mattel.com/news/news-details/2026/Matchbox-The-Movie-Premieres-October-9-on-Apple-TV/default.aspx"
+        ]
       }
     },
     "29": {
-      "runtime_seconds": 5760,
-      "anchor": "2026-10-11T12:50:00+02:00",
-      "confidence": "user_verified_runtime",
+      "runtime_seconds": 6600,
+      "anchor": "2026-10-11T12:36:30+02:00",
+      "confidence": "published_runtime_estimate",
       "movie": {
-        "title": "Practical Magic 2",
+        "title": "Madden",
         "year": 2026,
-        "description": "Generations of women in a family of witches are still haunted by a curse that has doomed their romantic relationships for centuries. To finally break its hold, they must confront painful family secrets and decide what they are prepared to sacrifice for one another.",
-        "director": "Susanne Bier",
-        "cast": "Sandra Bullock, Nicole Kidman, Joey King, Lee Pace, Maisie Williams",
-        "genre": "Fantasy, Romance, Comedy"
+        "description": "John Madden becomes one of American football's most recognizable personalities through his successful career coaching the Oakland Raiders, his close working relationship with owner Al Davis and his subsequent move into broadcasting. Behind the public persona, his relationship with his wife Virginia helps shape his journey. Madden eventually lends his name and expertise to a football video game that grows into a cultural phenomenon. The film tells the story of a coach whose influence reached generations of fans beyond the stadium.",
+        "director": "David O. Russell",
+        "cast": "Nicolas Cage (John Madden), Christian Bale, Kathryn Hahn, Sienna Miller, John Mulaney, Shane Gillis",
+        "genre": "Biography, Sports, Drama",
+        "sources": [
+          "https://www.aboutamazon.com/news/entertainment/madden-movie-nicolas-cage-prime-video",
+          "https://press.aboutamazon.com/prime-video/2026/11/amazon-the-nfl-and-the-mpa-celebrated-american-sports-storytelling-with-a-special-screening-of-madden-in-washington-d-c"
+        ]
       }
     },
     "30": {
-      "runtime_seconds": 5880,
+      "runtime_seconds": 7980,
       "anchor": "2026-10-11T12:53:00+02:00",
       "confidence": "published_runtime_estimate",
       "movie": {
         "title": "Sense and Sensibility",
         "year": 2026,
-        "description": "After their family fortunes change, sisters Elinor and Marianne Dashwood must navigate financial insecurity, social expectations and the uncertain prospect of marriage. Elinor tries to conceal her feelings behind composure and good judgment, while Marianne follows her heart with passionate openness. As each faces disappointment and unexpected possibilities, the sisters discover the value of balancing reason with emotion in this new adaptation of Jane Austen's beloved novel.",
+        "description": "After their family's circumstances change, sisters Elinor and Marianne Dashwood must navigate financial uncertainty, restrictive social expectations and the uncertain prospect of marriage. Elinor tries to protect herself and those around her through restraint and practical judgment, while Marianne embraces the passions of her heart. Both are tested by disappointment, changing loyalties and unexpected possibilities. In this adaptation of Jane Austen's novel, the sisters' experiences reveal the importance of both reason and emotion in love and life.",
         "director": "Georgia Oakley",
-        "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane, George MacKay, Fiona Shaw",
-        "genre": "Period Drama, Romance"
+        "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane, George MacKay, Fiona Shaw, Bodhi Rae Breathnach, Tom Brooke",
+        "genre": "Period Drama, Romance",
+        "sources": [
+          "https://www.focusfeatures.com/sense-and-sensibility",
+          "https://www.universalpicturesathome.com/movies/sense-and-sensibility-2026"
+        ]
       }
     }
   }
